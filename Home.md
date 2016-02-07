@@ -5,8 +5,8 @@ This is an experiment with Ogre1.9
 
 ### User stories and progress
 
-1. A blue avatar runs on a small square of grass
-1. Compile framework app with good folder structure - done
+* A blue avatar runs on a small square of grass
+* Compile framework app with good folder structure - done
 Automatically generate self-sufficient output folder for all configurations - done
 Display 256x256 (64mx64m) flat grass grid using Ogre terrain
 Generate bean avatar shape procedurally
