@@ -14,9 +14,6 @@ This is an experiment with Ogre1.9
  * Done - Avatar moves and is controled in thrid person camera style
  * Done - Unplanned - Added a patroling NPCs with basic AI 
  * Avatar animates (walks, run) when moving
-* Paged terrain keeps 9 blocks (1 block = 64mx64m) generated and displayed at all times updates when avatar changes block.
-* Paged terrain has fixed size (100x100) blocks.
-* Second app as a procedural object viewer
-* Basic parametric tree viewed in app
-* Basic parametric slug view in app
-* World is populated with with tree instances and slug instances
+* World is updated to a large size (at least 100x100 blocks of 128mx128m). Terrain is paged and neighbor blocks are loaded/unloaded as needed
+* Second app (or state) as a procedural object viewer with parameters accessible in the UI and option to update
+* Parametric walking spider added as NPC to the main app
