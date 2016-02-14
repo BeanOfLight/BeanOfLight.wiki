@@ -13,7 +13,7 @@ This is an experiment with Ogre1.9
  * Done - Display blue bean avatar
  * Done - Avatar moves and is controled in thrid person camera style
  * Done - Unplanned - Added a patroling NPCs with basic AI 
- * Avatar animates (walks, run) when moving
 * World is updated to a large size (at least 100x100 blocks of 128mx128m). Terrain is paged and neighbor blocks are loaded/unloaded as needed
 * Second app (or state) as a procedural object viewer with parameters accessible in the UI and option to update
+* Avatar animates (walks, run) when moving
 * Parametric walking spider added as NPC to the main app
