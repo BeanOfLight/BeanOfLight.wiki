@@ -12,7 +12,7 @@ This is an experiment with Ogre1.9
  * Done - Avatar shape procedurally
  * Done - Display blue bean avatar
  * Done - Avatar moves and is controled in thrid person camera style
- * Done - Unplanned - Added a patroling NPC with basic AI 
+ * Done - Unplanned - Added a patroling NPCs with basic AI 
  * Avatar animates (walks, run) when moving
 * Paged terrain keeps 9 blocks (1 block = 64mx64m) generated and displayed at all times updates when avatar changes block.
 * Paged terrain has fixed size (100x100) blocks.
