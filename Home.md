@@ -11,7 +11,7 @@ This is an experiment with Ogre1.9
  * Done - Display grass land using Ogre terrain
  * Done - Avatar shape procedurally
  * Done - Display blue bean avatar
- * Avatar moves and is controled in thrid person camera style
+ * Done - Avatar moves and is controled in thrid person camera style
  * Avatar animates (walks, run) when moving
 * Paged terrain keeps 9 blocks (1 block = 64mx64m) generated and displayed at all times updates when avatar changes block.
 * Paged terrain has fixed size (100x100) blocks.
