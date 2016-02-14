@@ -5,7 +5,7 @@ This is an experiment with Ogre1.9
 
 ### User stories and progress
 
-* A blue avatar runs on a small square of grass
+* Done - A blue avatar runs on a small square of grass
  * Done - Compile framework app with good folder structure
  * Done - Automatically generate self-sufficient output folder for all configurations
  * Done - Display grass land using Ogre terrain
